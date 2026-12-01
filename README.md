@@ -1,251 +1,292 @@
-# Sign-lanuage-datasets
-These datasets are used for machine-learning research
+# Sign Language Datasets
 
-**Todo**
-- [WLASL: A large-scale dataset for Word-Level American Sign Language](https://github.com/dxli94/WLASL/blob/master/README.md)
+[![GitHub stars](https://img.shields.io/github/stars/yayayru/sign-lanuage-datasets?style=social)](https://github.com/yayayru/sign-lanuage-datasets/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/yayayru/sign-lanuage-datasets?style=social)](https://github.com/yayayru/sign-lanuage-datasets/network/members)
+[![Last commit](https://img.shields.io/github/last-commit/yayayru/sign-lanuage-datasets)](https://github.com/yayayru/sign-lanuage-datasets/commits/master)
+[![License](https://img.shields.io/github/license/yayayru/sign-lanuage-datasets)](LICENSE)
 
-**Sign language datasets**
-- Co: Country
-- Class: Classes
-- Subj: Subjects
-- LL: Language level(W-Word,S-Sentence,H-Handshape)
-- Type: Type(V-Video, VR-Video(RGB), VD-Video(depth))
-- An: Annotations
-- Av: Availability(CA-Contact Author, PA-Publicly Available, Un-Unknown, Non-Non available)
-- T: There is in our hard drive?(Y-Yes, N-No)
+> A curated, research-oriented catalogue of **sign language datasets, corpora, lexical resources, fingerspelling collections, and 3D/pose data** — with task, language, scale, modality, access, and licensing notes.
 
-|id| Dataset name         |Co |Class|Subj |Samples   |Data  | LL  |Type     |An     |Av    |T|
-|--|----------------------|---|-----|-----|----------|------|-----|---------|-------|------|-|
-|1 | DGS Kinect 40        |Ger|40   |15   |3000      |      |W    |V,[9]    |       |PA    |Y|
-|2 | RWTH-PHOENIX-Weather |Ger|1200 |9    |45760     |52gb  |S    |V        |[18]   |PA    |Y|
-|3 | SIGNUM               |Ger|450  |25   |33210     |920gb |S    |V        |       |PA,[5]|N|
-|4 | GSL 20               |Gre|20   |6    |~840      |      |W    |         |       |CA    |Y|
-|5 | Boston ASL LVD       |USA|3300+|6    | 9800     |      |W    |V,[9]    |[19,20]|PA    |N|
-|6 | PSL Kinect 30        |Pol|30   |1    |30×10=300 |~1.2gb|W    |V,[10]   |       |PA    |Y|
-|7 | PSL ToF 84           |Pol|84   |1    |84×20=1680|~33gb |W    |V,[11]   |       |PA    |N|
-|8 | PSL 101              |Pol|?    |?    | ?        |?     |?    |?        |       |CA    |N|
-|9 | LSA64                |Arg|64   |10   | 3200     |20gb  |W    |VR       |[21]   |PA    |Y|
-|10| BosphorusSign        |Tur|     |     |          |      |     |         |       |Non   |N|
-|11| MSR Gesture 3D       |USA|12   |10   | 336      |28mb  |W    |VD       |       |PA    |N|
-|12| DEVISIGN-G           |Chi|36[1]|8    | 432      | ?    |W    |VR       |       |CA    |N|
-|13| DEVISIGN-D           |Chi|500  |8    | 6000     | ?    |W    |VR       |       |CA    |N|
-|14| DEVISIGN-L           |Chi|2000 |8    | 24000    | ?    |W    |VR       |       |CA    |N|
-|15| IIITA -ROBITA        |Ind|23   |?    |          | 284mb|W    |VR,[15]  |       |CA    |N|
-|16| Purdue ASL           |USA|?    |14[3]| ?        | ?    |W/S  |V,[14]   |       |[6]   |N|
-|17| CUNY ASL             |USA|?    |8    |~33000[4] | ?    |S    |VR,[16]  |[7]    |U     |N|
-|18| SignsWorld Atlas     |Ara|[2]  |10   | ?        | ?    |W,S,H|V,[17,14]|?      |U     |N|
+**Last reviewed:** 1 December 2026 · **Scope:** datasets and data resources only · **Contributions:** welcome
 
-[1] - letters/numbers;
-[2] - multiple types;
-[3] - only 5 available;
-[4] - glosses;
-[5] - 1TB, contact author to obtain hard drive;
-[6] - Request DVDs/HD;
-[7] - Signstream;
-[8] - ?;
-[9] - multiple angles;
-[10]- depth from Kinect camera;
-[11]- ToF camera;
-[12]- ?;
-[13]- ?;
-[14]- RGB;
-[15]- 320x240;
-[16]- mocap data;
-[17]- Images;
-[18]- Face, hand, end/start(unfinished);
-[19]- Hand;
-[20]- end/start;
-[21]- Hands and Head position;
-[22]- only ASL fingerspelling sequences.
+Looking for papers, models, methods, annotation tools, or deployment guidance? See the companion repository: [**AI for Sign Language — Research & Engineering Map**](https://github.com/yayayru/AI-for-Sign-language).
 
-*Dataset information and related papers*
-1.  [DGS Kinect 40 - German Sign Language](https://www.cvssp.org/data/KinectSign/webpages/downloads.html)
-    1.  [Sign Language Recognition using Sub-Units](http://jmlr.csail.mit.edu/papers/volume13/cooper12a/cooper12a.pdf), 2012, Cooper et al.
-    2.  [Sign Language Recognition using Sequential Pattern Trees](https://pdfs.semanticscholar.org/e8a1/84e76d6476ecc27857b1c1b280af5628d0ae.pdf) 2012, Ong et al.
-    3.  [Sign Spotting using Hierarchical Sequential Patterns with Temporal Intervals](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Ong_Sign_Spotting_using_2014_CVPR_paper.pdf) 2014, Ong et al.
-2.  [RWTH-PHOENIX v1 - German Sign Language](http://www-i6.informatik.rwth-aachen.de/~forster/database-rwth-phoenix.php) [RWTH-PHOENIX v2](https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX/)
-    1.  [Dataset paper](http://www-i6.informatik.rwth-aachen.de/publications/download/773/forster-lrec-2012.pdf) 2012, Forster et al.
-    2.  [Dataset extensions paper](http://www.lrec-conf.org/proceedings/lrec2014/pdf/585_Paper.pdf) 2014, Forster et al
-    3.  [Continuous sign language recognition: Towards large vocabulary statistical recognition systems handling multiple signers](http://www.sciencedirect.com/science/article/pii/S1077314215002088) 2015, Koller et al.
-    4.  [May the force be with you: Force-aligned signwriting for automatic subunit annotation of corpora](http://www-i6.informatik.rwth-aachen.de/publications/download/852/Koller-FG-2013.pdf) 2013, Koller et al.
-    5.  [Deep Sign: Hybrid CNN-HMM for Continuous Sign Language Recognition](http://epubs.surrey.ac.uk/812319/)
-3.  [SIGNUM - German Sign Language](http://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/)
-	
-    1.  [Rapid Signer Adaptation for Continuous Sign Language Recognition Using a Combined Approach of Eigenvoices, MLLR, and MAP](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/papers/paper-02.pdf) 2008, U. von Agris, C. Blömer, K.-F. Kraiss.
-    2.  [The Significance of Facial Features for Automatic Sign Language Recognition](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/papers/paper-03.pdf) 2008, U. von Agris, M. Knorr, K.-F. Kraiss.
-    3.  [Towards a Video Corpus for Signer-Independent Continuous Sign Language Recognition](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/papers/paper-04.pdf) 2007, U. von Agris, K.-F. Kraiss
-    4.  [Rapid Signer Adaptation for Isolated Sign Language Recognition](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/papers/paper-05.pdf)  2006, U. von Agris, D. Schneider, J. Zieren, K.-F. Kraiss.
-    5.  [Advanced Man-Machine Interaction. Fundamentals and Implementation](https://www.springer.com/gp/book/9783540306184) 	K.-F. Kraiss, ed.
-    6.  [Recent Developments in Visual Sign Language Recognition](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/papers/paper-01.pdf) 2008, 	U. von Agris, J. Zieren, U. Canzler, B. Bauer, K.-F. Kraiss.
-    7.  [Continuous sign language recognition: Towards large vocabulary statistical recognition systems handling multiple signers](http://www.sciencedirect.com/science/article/pii/S1077314215002088) 2015, Koller et al.
-    
-4.  Greek Sign Language (no website)
-    1.  [Sign Language Recognition using Sub-Units](http://jmlr.csail.mit.edu/papers/volume13/cooper12a/cooper12a.pdf), 2012, Cooper et al.
-    2.  [Sign Language Recognition using Sequential Pattern Trees](https://pdfs.semanticscholar.org/e8a1/84e76d6476ecc27857b1c1b280af5628d0ae.pdf) 2012, Ong et al.
-    3.  [Sign Spotting using Hierarchical Sequential Patterns with Temporal Intervals](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Ong_Sign_Spotting_using_2014_CVPR_paper.pdf) 2014, Ong et al.
-5.  [Boston ASLLVD - American Sign Language](http://www.bu.edu/av/asllrp/dai-asllvd.html)
-    1.  [Exploiting Phonological Constraints for Handshape Inference in ASL Video](http://www.bu.edu/asllrp/1826-CVPR_2011.pdf) 2011, Thangali et al.
-    2.  [A New Framework for Sign Language Recognition based on 3D Handshape Identification and Linguistic Modeling](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1138_Paper.pdf) 2014 - Dilsizian - 84% accuracy
-6.  [PSL Kinect 30 - Polish Sign Language](http://vision.kia.prz.edu.pl/dynamickinect.php)
-    1.  [Polish sign language words recognition with Kinect ](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6577826&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6577826)2013, Oszust et al.
-    2.  [Some Approaches to Recognition of Sign Language Dynamic Expressions with Kinect ](http://link.springer.com/chapter/10.1007%2F978-3-319-08491-6_7)2014, Oszust et al.
-    3.  [Recognition of Hand Gestures Observed by Depth Cameras](http://cdn.intechopen.com/pdfs-wm/48352.pdf) 2015, Kapuscinski et al.
-7.  [PSL ToF 84 - Polish Sign Language](http://vision.kia.prz.edu.pl/dynamictof.php)
-    1.  [Polish sign language words recognition with Kinect](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6577826&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6577826) 2013,Oszust et al.
-    2.  [Recognition of Hand Gestures Observed by Depth Cameras](http://cdn.intechopen.com/pdfs-wm/48352.pdf) 2015, Kapuscinski et al.
-8.  PSL 101 - Polish Sign Language (no website)
-    1.  [Modelling and Recognition of Signed Expressions Using Subunits Obtained by Data–Driven Approach](http://link.springer.com/chapter/10.1007%2F978-3-642-33185-5_35#page-2) 2012, Oszust et al.
-9.  [LSA64 Argentinian Sign
-    Language](http://facundoq.github.io/unlp/lsa64/index.html)
-    1.  [LSA64: an Argentinian Sign Language Dataset](http://sedici.unlp.edu.ar/handle/10915/56764)
-    2.  [Sign Languague Recognition Without Frame-Sequencing Constraints: A Proof of Concept on the Argentinian Sign Language](https://link.springer.com/chapter/10.1007/978-3-319-47955-2_28)
-    3.  [Dynamic Gesture Recognition and its Application to Sign Language](http://sedici.unlp.edu.ar/handle/10915/62945) 2017, Ronchetti
-    4.  [SIGN LANGUAGE RECOGNITION BASED ON HAND AND BODY SKELETAL DATA](https://www.researchgate.net/profile/Kosmas_Dimitropoulos/publication/325011717_Sign_Language_Recognition_based_on_Hand_and_Body_Skeletal_Data/links/5af160e3a6fdcc24364b1024/Sign-Language-Recognition-based-on-Hand-and-Body-Skeletal-Data.pdf) 2017,Konstantinidis et al.
-    5.  [Real-Time Sign Language Gesture (Word) Recognition from Video Sequences Using CNN and RNN](https://link.springer.com/chapter/10.1007/978-981-10-7566-7_63) 2018, Masood et al.
-10. [Turkish sign language dataset](https://www.cmpe.boun.edu.tr/pilab/BosphorusSign/home_en.html)
-11. [MSR Gesture 3D - ASL](https://www.microsoft.com/en-us/research/people/zliu/?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fzliu%2Factionrecorsrc%2F)[Download site](https://www.uow.edu.au/~wanqing/#Datasets)
-    1.  [Action Recognition from Depth Sequences Using Weighted Fusion of 2D and 3D Auto-Correlation of Gradients Features](https://link.springer.com/article/10.1007/s11042-016-3284-7) 2016, Chen et al
-12. [DEVISIGN G](http://vipl.ict.ac.cn/homepage/ksl/data.html#page3)
-13. [DEVISIGN D](http://vipl.ict.ac.cn/homepage/ksl/data.html#page3)
-14. [DEVISIGN L](http://vipl.ict.ac.cn/homepage/ksl/data.html#page3)
-15. [IIITA -ROBITA Indian Sign Language Gesture Database ](<https://robita.iiita.ac.in/dataset.php>)
-    1.  [Recognizing & Interpreting Indian Sign Language Gesture for Human Robot Interaction](https://ieeexplore.ieee.org/document/5640434/) 2010, Nandy et al.
-    2.  [Recognition of Isolated Indian Sign Language gesture in Real Time ](https://pdfs.semanticscholar.org/fa4d/a909eeebc9a923e29502e3eb2dd6c40ca083.pdf)2010, Nandy et al.
-16. [Purdue ASL Dataset](http://www2.ece.ohio-state.edu/~aleix/ASLdatabase.htm)
-17. [CUNY ASL Dataset for Animation](https://facundoq.github.io/unlp/sign_language_datasets/latlab.cs.qc.cuny.edu/corpus)
-    1.  [Collecting and evaluating the CUNY ASL corpus for research on American Sign Language animation](https://www.sciencedirect.com/science/article/pii/S0885230813000879)
-18. [SignsWorld Atlas; a benchmark Arabic Sign Language database](https://www.sciencedirect.com/science/article/pii/S1319157814000548)
+---
 
-**Datasets Handshape features (Handshape/hand posture datasets) but not all are for sign language**
+## Contents
 
-|id|Name                           |Co |Clas|Sub|Samples| Data | Type              | Availability |
-|--|-------------------------------|---|----|---|-------|------|-------------------|--------------|
-| 1|ASL Fingerspelling A           |USA| 24 | 5 | 131000| 2.1gb|images (depth+rgb) | Free download|
-| 2|ASL Fingerspelling B           |USA| 24 | 9 |       | 317mb|images (depth)     | Free download|
-| 3|LSA16 handshapes               |Arg| 16 |10 | 800   |   7mb|images (rgb)       | Free download|
-| 4|PSL Fingerspelling ToF         |Pol| 16 | 3 | 960   |~290mb|3D point cloud     | Free download|
-| 5|ISL                            |Iri|[23]| 6 | [24]  | 170mb|segmented images   | Free download|
-| 6|RWTH-PHOENIX-Weather Handshapes|Ger| 60 |   | [25]  |+ 17gb|Hand Images (rgb)  | Free download|
-| 7|Japanese Fingerspelling Dataset|Jap| 41 |10 | 8055  | 4.5mb|[26]               | Free download|
-| 8|NUS hand posture dataset I     |Sin| 10 | ? | 240   |   3mb|images(rgb),160x120| Free download|
-| 9|NUS hand posture dataset II    |Sin| 10 |40 | 2000  |  73mb|images(rgb)160x120 | Free download|
-|10|CIARP                          |\- | 10 | ? | 6000  |  11mb|images(rgb)38x38   | Free download|
-|11|RTWH Fingerspelling dataset    |Ger|    |   |       |      |                   |              |
-|12|Indian Kinect                  |Ind| 40 |18 | 5041  |   2gb|[27]               | Free download|
-|13|[ArASL]                        |Ara| 32 | ? | 54,049|  64mb|images(rgb)        | Free download|
-|14|ChicagoFSWild                  |USA|[2] |160| ?     |      | images(rgb)       | Free download|     
-|15|ChicagoFSWild+                 |USA|    |   |       |      |                   |              |
+- [Start here](#start-here)
+- [2026 updates](#2026-updates)
+- [How to read this catalogue](#how-to-read-this-catalogue)
+- [Continuous and sentence-level corpora](#continuous-and-sentence-level-corpora)
+- [Word-level and isolated-sign datasets](#word-level-and-isolated-sign-datasets)
+- [Fingerspelling datasets](#fingerspelling-datasets)
+- [3D, pose, and derived datasets](#3d-pose-and-derived-datasets)
+- [Lexical resources and dataset indexes](#lexical-resources-and-dataset-indexes)
+- [Historical and access-restricted resources](#historical-and-access-restricted-resources)
+- [Choosing a dataset](#choosing-a-dataset)
+- [Dataset documentation checklist](#dataset-documentation-checklist)
+- [Licensing, consent, and responsible use](#licensing-consent-and-responsible-use)
+- [How to contribute](#how-to-contribute)
+- [Citation](#citation)
 
-[ArASL] - Arabic Alphabets Sign Language Dataset;
-[2] - multiple types;
-[23]- 23 static + 3 dynamic;
-[24]- 58114 frames/468 videos; 
-[25]- 3359 labelled + 17gb unlabeled
-[26]- segmented images (rgb), 32x32
-[27]- images (rgb+depth) 640x480
+## Start here
 
-*Dataset information and related papers*
-1.  [ASL Fingerspelling](http://empslocal.ex.ac.uk/people/staff/np331/index.php?section=FingerSpellingDataset)
-    1.  [Spelling It Out: Real-Time ASL Fingerspelling Recognition](http://personal.ee.surrey.ac.uk/Personal/N.Pugeault/publications/PugeaultBowden2011b.pdf). 2011, Pugeault et al.
-    2.  [Recognition of Hand Gestures Observed by Depth Cameras](http://cdn.intechopen.com/pdfs-wm/48352.pdf). 2015, Kapuscinski et al.
-2.  [PSL Fingerspelling ToF](http://vision.kia.prz.edu.pl/statictof.php)
-    1.  [Recognition of Hand Gestures Observed by Depth Cameras](http://cdn.intechopen.com/pdfs-wm/48352.pdf). 2015, Kapuscinski et al.
-3.  [LSA16 handshapes](http://facundoq.github.io/unlp/lsa16/index.html)
-    1.  [Handshape recognition for Argentinian Sign Language using ProbSom](http://journal.info.unlp.edu.ar/wp-content/uploads/2015/10/JCST-42-Paper-1.pdf). 2016, Ronchetti et al.
-    2.  [A Study of Convolutional Architectures for Handshape Recognition applied to Sign Language](http://sedici.unlp.edu.ar/handle/10915/63481) 2017, Quiroga et al.
-4.  [ISL Irish Sign Language Letters](https://github.com/marlondcu/ISL).
-    1.  [A Dataset for Irish Sign Language Recognition](http://doras.dcu.ie/21882/1/IMVIP_short_cr.pdf) 2017, Oliveira et al.
-    2.  [A comparison between end-to-end approaches and feature extraction based approaches for Sign Language recognition](http://doras.dcu.ie/22132/1/Houssem_-_IVCNZ_2017.pdf) 2017, Oliveira et al.
-5.  [RWTH-PHOENIX-Weather 2014 MS Handshapes](https://www-i6.informatik.rwth-aachen.de/~koller/1miohands-data/)
-    1.  [Deep Hand: How to Train a CNN on 1 Million Hand Images When Your Data Is Continuous and Weakly Labelled ](https://www-i6.informatik.rwth-aachen.de/publications/download/1000/Koller-CVPR-2016.pdf) 2017, Koller et al.
-6.  [Japanese Sign Language Dataset](http://home.agh.edu.pl/~bkw/research/data/mva/jsl.zip)
-    1.  [Recognition of JSL Finger Spelling Using Convolutional Neural Networks](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7986796) 2017, Hosoe, Sako and Kwolek
-    2.  [Learning Siamese Features for Finger Spelling Recognition](https://link.springer.com/chapter/10.1007/978-3-319-70353-4_20) 2017, Sako and Kwolek
-7.  [NUS hand posture dataset I](https://www.ece.nus.edu.sg/stfpage/elepv/NUS-HandSet/)
-    1.  [Hand posture and face recognition using a Fuzzy-Rough Approach](http://vadakkepat.com/web/images/stories/pubs/ijhr-2010.pdf) 2010, Pramod Kumar P, Prahlad Vadakkepat, and Loh Ai Poh
-    2.  [Hand Posture Recognition Using Convolutional Neural Network](https://www.researchgate.net/publication/322915265_Hand_Posture_Recognition_Using_Convolutional_Neural_Network)
-8.  [NUS hand posture dataset II](https://www.ece.nus.edu.sg/stfpage/elepv/NUS-HandSet/)
-    1.  [Attention Based Detection and Recognition of Hand Postures Against Complex Backgrounds](http://link.springer.com/article/10.1007%2Fs11263-012-0560-5?LI=true) 2013, Pisharady et al
-9.  [CIARP 2017](http://home.agh.edu.pl/~bkw/code/ciarp2017/)
-    1.  [Hand Posture Recognition Using Convolutional Neural Network](https://link.springer.com/chapter/10.1007/978-3-319-75193-1_53)
-10. [RTWH Fingerspelling dataset](http://www-i6.informatik.rwth-aachen.de/aslr/fingerspelling.php)
-11. [Modeling Image Variability in Appearance-Based Gesture Recognition. In ECCV Workshop on Statistical Methods in Multi-Image and Video Processing](https://www-i6.informatik.rwth-aachen.de/publications/download/29/Dreuw-ECCV-SMVP-2006.pdf)
-12. [Indian Kinect](https://www.ias.ac.in/article/fulltext/sadh/041/02/0161-0182) [github](https://github.com/zafar142007/Gesture-Recognition-for-Indian-Sign-Language-using-Kinect)
-13. [Nearest neighbour classification of Indian sign language gestures using kinect camera](https://www.ias.ac.in/article/fulltext/sadh/041/02/0161-0182) 2016, Ansari and Harit
-14. [Arabic Alphabets Sign Language Dataset (ArASL)](https://data.mendeley.com/datasets/y7pckrw6z2/1)
-15. [Arabic Alphabet and Numbers Sign Language Recognition](https://www.researchgate.net/publication/285755274_Arabic_Alphabet_and_Numbers_Sign_Language_Recognition)
-16. [ChicagoFSWild](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm#download)
-    1.  [American Sign Language fingerspelling recognition in the wild](https://arxiv.org/pdf/1810.11438.pdf)
-    2.  [Fingerspelling recognition in the wild with iterative visual attention](https://arxiv.org/pdf/1908.10546.pdf)
-17. [ChicagoFSWild+](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm#download)
-    1.  [Fingerspelling recognition in the wild with iterative visual attention](https://arxiv.org/pdf/1908.10546.pdf)
+| Research goal | Useful starting points |
+|---|---|
+| Continuous sign language translation (video → text) | [How2Sign](https://how2sign.github.io/), [OpenASL](https://github.com/chevalierNoir/OpenASL), [YouTube-ASL](https://github.com/google-research/google-research/tree/master/youtube_asl), [PHOENIX14T](https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/), [CSL-Daily](https://ustc-slr.github.io/datasets/2021_csl_daily/) |
+| Isolated sign recognition | [WLASL](https://dxli94.github.io/WLASL/), [MS-ASL](https://www.microsoft.com/en-us/research/project/ms-asl/), [AUTSL](https://cvml.ankara.edu.tr/datasets/), [INCLUDE](https://github.com/AI4Bharat/INCLUDE) |
+| Low-resource and regional datasets | [iSign (ISL)](https://exploration-lab.github.io/iSign/), [MoSL (Moroccan Sign Language)](https://data.mendeley.com/datasets/23phgyt3mt/1), [CASL-W60](https://doi.org/10.1016/j.dib.2025.111790), [LSA-T](https://midusi.github.io/lsa-t/) |
+| Fingerspelling | [FS23K (BSL)](https://taeinkwon.com/projects/fs23k), [ChicagoFSWild](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm), [ChicagoFSWild+](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm#download) |
+| 3D signing, pose, and avatar research | [SignAvatars](https://signavatars.github.io/), [Épée](https://huggingface.co/datasets/CLERC-DATA/epee), [SignNet-1M](https://github.com/openhe-hub/SignNet-1M) |
+| Search for a resource by signed language | [Sign Language Dataset Compendium](https://www.sign-lang.uni-hamburg.de/lr/compendium/), [Language index](https://www.sign-lang.uni-hamburg.de/lr/compendium/language/index.html) |
 
-**Continuous hand pose**
+## 2026 updates
 
-1.  [NYU Hand pose dataset](https://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm)
-    1.  [Real-Time Continuous Pose Recovery of Human Hands Using Convolutional Networks](https://cims.nyu.edu/~tompson/others/TOG_2014_paper_PREPRINT.pdf)
+The dataset landscape is changing quickly. These recent resources and releases are especially relevant:
 
-**Datasets of facial features**
-1.  QLIBRAS
-    1.  [QLIBRAS: A novel database for grammatical facial expressions in Brazilian Sign Language](https://pdfs.semanticscholar.org/919a/1e2bea81a7dc52dfa20fe530cf75a8f307da.pdf)
-2. [WIDER FACE: A Face Detection Benchmark](http://shuoyang1213.me/WIDERFACE/)
-    1.  [Fingerspelling recognition in the wild with iterative visual attention](https://arxiv.org/pdf/1908.10546.pdf)
+- **A large-scale dataset survey:** *Sign-Language Datasets at Scale* (ACL 2026) indexes **120 resources across 35 signed languages**, analyses modality imbalance, annotation granularity, and signer bias, and introduces a 24-field Sign-Language Datasheet. [Paper](https://aclanthology.org/2026.acl-long.1928/) · [DOI](https://doi.org/10.18653/v1/2026.acl-long.1928).
+- **SignNet-1M:** an ECCV 2026 project that creates augmented versions of source corpora across ASL, Chinese Sign Language (CSL), and German Sign Language (DGS). As of 24 November 2026, the project lists released How2Sign and PHOENIX14T viewpoint-augmentation subsets; the full project is released subset by subset. These are **derived/augmented data**, not one million independently recorded signing clips. [Project and release status](https://github.com/openhe-hub/SignNet-1M).
+- **FS23K:** a 2026 British Sign Language fingerspelling resource with about **23K words** and **133K temporal boundaries**. Access is provided through the BOBSL resource page and may be restricted. [Project](https://taeinkwon.com/projects/fs23k) · [BMVC 2026 paper](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00043.html) · [BOBSL](https://www.robots.ox.ac.uk/~vgg/data/bobsl/).
+- **Épée v0.4:** an ASL keypoint-and-annotation release with **2,400 clips, 8 Deaf signers, 179.9 minutes, 1,501 unique glosses, and 128 keypoints per frame**. The public release contains keypoints and annotations, not raw video, and is licensed **CC BY-NC-SA 4.0**. [Dataset](https://huggingface.co/datasets/CLERC-DATA/epee) · [Release details and DOI](https://clerc.io/data).
+- **MoSL:** a Moroccan Sign Language collection with **2,199 isolated-sign videos from 9 native signers**. The Mendeley Data record lists CC BY 4.0. [Dataset](https://data.mendeley.com/datasets/23phgyt3mt/1) · [Data in Brief paper](https://doi.org/10.1016/j.dib.2025.112395).
+- **CASL-W60:** a Central African Sign Language word-level collection with **5,889 videos, 60 vocabulary items, and 19 volunteers**. The paper describes a limited vocabulary and a signer pool with a strong gender imbalance; access is subject to the dataset's data-use agreement. [Paper](https://doi.org/10.1016/j.dib.2025.111790) · [Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC12266567/).
 
-**Datasets of lip reading features**
-1.   [GRID corpus - Lip](http://spandh.dcs.shef.ac.uk/gridcorpus/)
-     1.   [LipNet: End-to-End Sentence-level Lipreading](https://arxiv.org/pdf/1611.01599.pdf)
-     2.   [Dynamic Stream Weighting for Turbo-Decoding-Based Audiovisual ASR](https://pdfs.semanticscholar.org/3087/e40e076b2a7bbb1e7a6efb7779a941283853.pdf)
-2.   [AVICAR - Lip](http://www.isle.illinois.edu/sst/AVICAR/)
-     1. [Classification and Feature Extraction by Simplexization](https://ieeexplore.ieee.org/document/4451093)
-3.   [AVLetter](http://www.ee.surrey.ac.uk/Projects/LILiR/datasets/avletters1/index.html)
-     1. [Temporal Multimodal Learning in Audiovisual Speech Recognition](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Hu_Temporal_Multimodal_Learning_CVPR_2016_paper.pdf)
-4.   [CUAVE](http://people.csail.mit.edu/siracusa/avdata/)
-     1. [CUAVE: A new audio-visual database for multimodal human-computer interface research](https://www.researchgate.net/publication/228722705_CUAVE_A_new_audio-visual_database_for_multimodal_human-computer_interface_research)
-5.   OuluVS1 (no website)
-     1. [Lip Reading in the Wild](https://www.robots.ox.ac.uk/~vgg/publications/2016/Chung16/chung16.pdf)
-6.   [OuluVS2](http://www.ee.oulu.fi/research/imag/OuluVS2/)
-     1. [Out of time: automated lip sync in the wild](https://www.robots.ox.ac.uk/~vgg/publications/2016/Chung16a/chung16a.pdf)
-7.   [BBC TV](http://www.robots.ox.ac.uk/~vgg/data/lip_reading/lrw1.html)
-     1. [Lip Reading in the Wild](https://www.robots.ox.ac.uk/~vgg/publications/2016/Chung16/chung16.pdf)
+The [Sign Language Dataset Compendium](https://www.sign-lang.uni-hamburg.de/lr/compendium/) is also an essential complementary index. Its v1.5.0 release covers corpora and lexical resources; its language index currently lists resources involving 83 signed languages. The compendium and the ACL survey use different scopes and counting methods, so their totals should not be compared as if they were the same benchmark.
 
-The table from the paper - [LipNet: End-to-End Sentence-level Lipreading](https://arxiv.org/pdf/1611.01599.pdf)
+## How to read this catalogue
 
-| **Method** | **Dataset** | **Size** | **Output** | **Accuracy** |
-|----------------|-----------------|------------|--------------- |------------------ |
-| Fu et al. (2008)      | AVICAR | 851 | Digits | 37.9% |
-| Hu et al. (2016) | AVLetter | 78 | Alphabet | 64.6%|
-| Papandreou et al. (2009) | CUAVE | 1800 | Digits | 83.0%|
-| Chung & Zisserman (2016a) |OuluVS1 | 200 | Phrases | 91.4% |
-| Chung & Zisserman (2016b) | OuluVS2 | 520 | Phrases | 94.1% |
-| Chung & Zisserman (2016a) | BBC TV | > 400000 | Words | 65.4% |
-| Gergen et al. (2016) | GRID | 29700 | Words | 86.4% |
-| LipNet | GRID | 28775 | Sentences | 95.2% |
-**Datasets of emotion reading features**
-- Предобученные модели распознавания эмоций EmoPy выложили в открытый доступ [`Neurohive`](https://neurohive.io/ru/novosti/emopy-emotion-recognition/?fbclid=IwAR3mE6sOLIM3Th4s6Cq5ww0mvAkuYCEKV07wTCbYkIuMbqeS9H1OGv-ElzA)
-- F2ED: датасет для распознавания эмоций на лице https://neurohive.io/ru/novosti/f2ed-dataset-dlya-raspoznavaniya-emocij-na-lice/?fbclid=IwAR3krXoMfAJySGuZAQsVkDwPoNIfex44EgLvDJCK5-24kX9hhVYzV_7WS4E
+Dataset sizes and access conditions can change. Counts below are taken from the linked project pages or publications and should be treated as **release-specific**, not timeless facts.
 
+### Access labels
 
-**Other info**
-Kevin Murphy mantains a similar list for [Action Recognition Datasets](http://www.cs.ubc.ca/~murphyk/videodata.html).
-Other similar websites with sign language dataset compilations are:
--   [Chalearn dataset list](http://ww1.chalearn.org/resou/databases)
--   [RWTH datasets list](https://www-i6.informatik.rwth-aachen.de/web/Software/Databases/Signlanguage/?db=rwth-boston-104)
+- **Open / public:** a public download or public dataset record is available. This does not automatically grant commercial or redistribution rights.
+- **Research agreement:** a data-use agreement, application, or institutional approval may be required.
+- **Request / restricted:** access is controlled by the authors or resource owners.
+- **Video IDs / links:** annotations may be public while the original videos remain on a third-party platform.
+- **Derived / synthetic:** data are generated from, or transformed from, one or more source corpora. The source corpora's terms still apply.
+- **Dictionary / lexical resource:** useful for vocabulary, retrieval, and representation learning, but not necessarily a sentence-aligned corpus.
 
-Papers that cite datasets that are unavailable:
--   480 signs, Indian Sign Language
-    -   [Segment, Track, Extract, Recognize and Convert Sign Language Videos to Voice/Text](https://pdfs.semanticscholar.org/37f8/0b0bf92dae99fc66fea90973e3b3e1b42e86.pdf) 2012, Kishore and Kumar
-    -   [Selfie video based continuous Indian sign language recognition system](https://www.sciencedirect.com/science/article/pii/S2090447917300217) 2017, Rao and Kishore
--   10 signs, indian sign language
-    -   [Recognizing & interpreting Indian Sign Language gesture for Human Robot Interaction](https://ieeexplore.ieee.org/document/5640434/?part=1) 2010, Nandy et al.
--   24 static handshapes, Indian Sign Language
-    -   [Recognition of Indian Sign Language in Live Video](https://arxiv.org/pdf/1306.1301.pdf) 2013, Singha and Das Hand movement datasets (movement only):
-1.  [LIBRAS hand movement](https://archive.ics.uci.edu/ml/datasets/Libras+Movement)
-    1.  [Hand Movement Recognition for Brazilian Sign Language: A Study Using Distance-Based Neural Networks.](https://ieeexplore.ieee.org/document/5178917/)
+### Task abbreviations
 
-**References**
-- ~~https://facundoq.github.io/unlp/sign_language_datasets/index.html~~
-- https://facundoq.github.io/guides/sign_language_datasets/slr
+| Abbreviation | Meaning |
+|---|---|
+| ISLR | Isolated Sign Language Recognition |
+| CSLR | Continuous Sign Language Recognition |
+| SLT | Sign Language Translation |
+| SLP | Sign Language Production / Generation |
+| FS | Fingerspelling |
+| SLP corpus | Linguistic corpus of signed-language use |
+| Pose / 3D | Landmark, skeleton, mesh, motion-capture, or avatar-oriented data |
 
+---
 
-# TODO
-https://github.com/Nikhilkohli1/Real-Time-Interaction-Using-Sign-Language
+## Continuous and sentence-level corpora
+
+These resources are useful for continuous recognition, translation, alignment, discourse research, or multimodal modelling. They differ substantially in domain and annotation quality.
+
+| Dataset | Signed language / task | Scale and modalities | Access and important notes |
+|---|---|---|---|
+| [RWTH-PHOENIX-Weather 2014T (PHOENIX14T)](https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/) | DGS ↔ German; CSLR and SLT | 8,257 sentence pairs from broadcast weather forecasts; video, glosses, and German translations | Public research benchmark. Narrow weather domain; do not infer general conversational performance from it. Check the current benchmark protocol and known split-overlap analyses. |
+| [CSL-Daily](https://ustc-slr.github.io/datasets/2021_csl_daily/) | Chinese Sign Language ↔ Mandarin; CSLR and SLT | About 20.6K daily-life sentence clips with gloss and spoken-language annotations | Research access requires following the release agreement. A useful complement to the narrow PHOENIX domain. |
+| [How2Sign](https://how2sign.github.io/) | ASL ↔ English; continuous SLT and multimodal learning | More than 80 hours; multi-view RGB, depth, pose annotations, glosses, and English translations | Research release under CC BY-NC 4.0; check the official page for exact modality availability and terms. |
+| [OpenASL](https://github.com/chevalierNoir/OpenASL) | ASL ↔ English; in-the-wild SLT | 288 hours of online videos from 200+ signers, with English subtitles | Video provenance and source-platform terms matter. The repository provides dataset information and processing resources. |
+| [YouTube-ASL](https://github.com/google-research/google-research/tree/master/youtube_asl) | ASL ↔ English; open-domain SLT | 11,093 videos, about 984 hours, and 610K+ English captions | The release provides IDs and annotations; source videos remain on YouTube and are subject to creator/platform availability and terms. |
+| [BOBSL](https://www.robots.ox.ac.uk/~vgg/data/bobsl/) | BSL; continuous signing, subtitle alignment, sign spotting, and fingerspelling | More than 1,400 hours of broadcast video and large-scale automatic annotations | Access is controlled and requires agreement with the resource owners/BBC terms. The site hosts multiple annotation releases; record the exact subset used. |
+| [BSL-1K](https://www.robots.ox.ac.uk/~vgg/research/bsl1k/) | BSL; sign spotting and recognition | 1,000 hours of broadcast signing with weak subtitle alignment and a 1,000-sign vocabulary | Weakly aligned labels are not equivalent to manually verified sentence translations. See BOBSL for a broader resource family. |
+| [iSign](https://exploration-lab.github.io/iSign/) | Indian Sign Language ↔ English; video/text and pose/text tasks | More than 118K video–sentence/phrase pairs; benchmark tasks include video-to-text and pose-to-text | A major ISL benchmark. Check the project page for the specific task split, release, and licence. |
+| [LSA-T](https://midusi.github.io/lsa-t/) | Argentinian Sign Language ↔ Spanish; continuous SLT | Sentence-level video, subtitles, and signer keypoints; published corpus and later project releases report different counts | Cite the exact release/version used. Do not mix the paper's corpus statistics with the current downloadable subset. |
+| [Public DGS Corpus](https://www.sign-lang.uni-hamburg.de/dgs-korpus/public-dgs-corpus.html) | German Sign Language; corpus linguistics and continuous signing | Public selections from a much larger DGS corpus; video and rich linguistic annotation | Excellent linguistic resource. Public portals expose selected material; access conditions and annotation layers vary. |
+| [SIGNUM](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/) | DGS; lexical and recognition research | Historical multi-signer video resource; older catalogues report 33K+ recordings and 25 signers | Large legacy resource; verify current download route, exact subset, and licence with the project. |
+
+## Word-level and isolated-sign datasets
+
+These datasets are suitable for vocabulary classification, sign spotting components, fingerspelling subproblems, and controlled recognition experiments. **Isolated-word accuracy is not sentence translation.**
+
+| Dataset | Signed language / task | Scale and modalities | Access and important notes |
+|---|---|---|---|
+| [WLASL](https://dxli94.github.io/WLASL/) | ASL; ISLR | 21,083 videos, 2,000 word classes, 119 signers | Popular large-vocabulary benchmark. Check the current download instructions and original video rights. |
+| [MS-ASL](https://www.microsoft.com/en-us/research/project/ms-asl/) | ASL; ISLR | 25,513 annotated videos, 1,000 classes, 222 signers | Includes signer-independent evaluation. Still an isolated-sign benchmark, not continuous SLT. |
+| [AUTSL](https://cvml.ankara.edu.tr/datasets/) | Turkish Sign Language; ISLR | 38,336 samples, 226 signs, 43 signers; RGB, depth, and skeleton modalities | Useful for controlled cross-signer and multi-modal experiments. Use the official splits and access terms. |
+| [INCLUDE](https://github.com/AI4Bharat/INCLUDE) | Indian Sign Language; ISLR | 4,287 videos, 263 sign classes, 7 signers | Focused vocabulary benchmark with a small signer pool; not representative of all ISL variation. |
+| [LSA64](https://facundoq.github.io/unlp/lsa64/index.html) | Argentinian Sign Language; ISLR | 3,200 videos, 64 signs, 10 signers | Useful small-scale baseline; vocabulary and signer coverage are limited. |
+| [MoSL — Moroccan Sign Language](https://data.mendeley.com/datasets/23phgyt3mt/1) | Moroccan Sign Language; ISLR | 2,199 isolated-sign videos from 9 native signers; alphabet, numbers, pronouns, and everyday vocabulary | Mendeley Data lists CC BY 4.0. See the [2026 Data in Brief paper](https://doi.org/10.1016/j.dib.2025.112395). |
+| [CASL-W60](https://doi.org/10.1016/j.dib.2025.111790) | Central African Sign Language (as defined by the authors); word-level recognition | 5,889 videos, 60 vocabulary items, 19 volunteers | Access is subject to a data-use agreement. The paper notes a limited vocabulary, signer imbalance, and landmark-detection limitations. |
+| [DEVISIGN-G / DEVISIGN-D / DEVISIGN-L](http://vipl.ict.ac.cn/homepage/ksl/data.html#page3) | Chinese Sign Language; isolated recognition | Historical releases are reported with 36, 500, and 2,000 classes respectively; RGB video | Verify the exact subset, class definitions, download availability, and licence with the resource owners. |
+| [DGS Kinect 40](https://www.cvssp.org/data/KinectSign/webpages/downloads.html) | DGS; isolated recognition | 3,000 samples, 40 classes, 15 signers; Kinect video/depth | Older controlled-capture benchmark; useful for historical comparisons, not in-the-wild generalisation. |
+| [GSL 20](https://www.sign-lang.uni-hamburg.de/lr/compendium/) | Greek Sign Language; isolated vocabulary | Older catalogue reports 20 classes and approximately 840 samples | The original access route is unclear; use the compendium to locate current resource information. |
+| [PSL Kinect 30](http://vision.kia.prz.edu.pl/dynamickinect.php) | Polish Sign Language; isolated recognition | 30 signs, 10 repetitions, approximately 300 clips; Kinect depth/RGB | Legacy dataset; the original catalogue reports one signer. |
+| [PSL ToF 84](http://vision.kia.prz.edu.pl/dynamictof.php) | Polish Sign Language; isolated recognition | 84 signs, 20 repetitions, approximately 1,680 samples; time-of-flight depth | Legacy depth dataset; check current availability and one-signer limitation. |
+| [BosphorusSign](https://www.cmpe.boun.edu.tr/pilab/BosphorusSign/home_en.html) | Turkish Sign Language; sign recognition | Dataset of Turkish signs; detailed scale and access should be checked on the project page | Older project; verify the current status before building a pipeline around it. |
+| [IIITA-ROBITA](https://robita.iiita.ac.in/dataset.php) | Indian Sign Language; isolated gestures/signs | Older RGB dataset; historical catalogues report 23 classes, but sample and signer metadata are incomplete | Treat published figures as provisional until confirmed against the original release. |
+| [ArASL](https://data.mendeley.com/datasets/y7pckrw6z2/1) | Arabic alphabet sign language; static alphabet recognition | 54,049 images across 32 alphabet classes | Image classification resource, not continuous signing or sentence translation. |
+| [Boston ASLLVD](https://www.bu.edu/av/asllrp/dai-asllvd.html) | ASL; lexical video database and sign recognition | More than 3,300 signs and about 9,800 annotated tokens in historical descriptions | Rich lexical/phonological resource. Check the official access and annotation documentation. |
+| [Purdue ASL Dataset](http://www2.ece.ohio-state.edu/~aleix/ASLdatabase.htm) | ASL; historical video resource | Older catalogue reports multiple signers; current scale and availability need confirmation | Access may require a request or legacy media. Verify before citing sample counts. |
+| [CUNY ASL Corpus for Animation](https://facundoq.github.io/unlp/sign_language_datasets/latlab.cs.qc.cuny.edu/corpus) | ASL; animation-oriented corpus | Historical descriptions report a large set of glossed/annotated material | Designed for animation research; not interchangeable with a modern naturalistic video corpus. |
+| [SignsWorld Atlas](https://www.sciencedirect.com/science/article/pii/S1319157814000548) | Arabic sign resources; lexical/visual benchmark | Includes multiple resource types; older catalogue metadata is incomplete | Treat as a historical reference and verify the actual downloadable data and licence. |
+
+## Fingerspelling datasets
+
+Fingerspelling is a distinct subtask: letters are produced sequentially, often with coarticulation, handshape variation, and mouthings. A fingerspelling dataset should not be presented as a general sign-language translation corpus.
+
+| Dataset | Language / task | Scale and annotations | Access and notes |
+|---|---|---|---|
+| [FS23K](https://taeinkwon.com/projects/fs23k) | BSL; fingerspelling in continuous signing | About 23K fingerspelled words and 133K temporal boundaries; 2026 release includes letter-aware annotations | Available through [BOBSL](https://www.robots.ox.ac.uk/~vgg/data/bobsl/); access may be restricted. [BMVC 2026 paper](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00043.html). |
+| [ChicagoFSWild](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm) | ASL; in-the-wild fingerspelling | Naturalistic fingerspelling segments from online video | Useful for names and out-of-vocabulary words; inspect annotation granularity and source-video conditions. |
+| [ChicagoFSWild+](https://ttic.uchicago.edu/~klivescu/ChicagoFSWild.htm#download) | ASL; fingerspelling recognition | Expanded resource associated with ChicagoFSWild research | Follow the official download and use instructions. |
+| [ASL Fingerspelling Dataset](http://empslocal.ex.ac.uk/people/staff/np331/index.php?section=FingerSpellingDataset) | ASL; fingerspelling recognition | RGB/depth hand imagery and sequences; older work reports 131K samples in one release description | Check the exact release and original paper; not all versions share the same structure. |
+| [RWTH-PHOENIX-Weather 1M Hands](https://www-i6.informatik.rwth-aachen.de/~koller/1miohands-data/) | DGS; hand-image/handshape pretraining | Large collection of weakly labelled hand crops | Auxiliary hand-appearance data derived from continuous signing; not a sentence-level corpus. |
+| [Japanese Sign Language Fingerspelling](http://home.agh.edu.pl/~bkw/research/data/mva/jsl.zip) | JSL; alphabet fingerspelling | Historical description reports 8,055 images, 41 classes, and 10 signers | Static/segmented image benchmark; verify current download availability. |
+| [Irish Sign Language letters](https://github.com/marlondcu/ISL) | Irish Sign Language; alphabet recognition | Historical paper describes 468 videos / 58,114 frames | Letter-level resource; do not confuse Irish Sign Language with Indian Sign Language (both are often abbreviated ISL). |
+
+## 3D, pose, and derived datasets
+
+These resources are particularly relevant to holistic motion modelling, avatar generation, pose-based recognition, and robustness research. Always distinguish captured human data from synthetic or transformed data.
+
+| Resource | Language / task | Scale and representation | Access and important notes |
+|---|---|---|---|
+| [SignAvatars](https://signavatars.github.io/) | Multi-source sign motion; 3D recognition and production | 70K motion sequences, 153 signers, and 8.34M 3D holistic annotations; body, hands, and face | A 3D motion/mesh resource and benchmark. Verify source subsets and dataset terms before reuse. [Code](https://github.com/ZhengdiYu/SignAvatars). |
+| [Épée v0.4](https://huggingface.co/datasets/CLERC-DATA/epee) | ASL; keypoint sequences, glosses, and temporal segmentation | 2,400 clips, 8 Deaf signers, 179.9 minutes, 1,501 unique glosses, 128 keypoints/frame | Public release contains keypoints and annotations, not raw video. CC BY-NC-SA 4.0; see [release notes and DOI](https://clerc.io/data). |
+| [SignNet-1M](https://github.com/openhe-hub/SignNet-1M) | ASL, CSL, and DGS; robustness and augmentation benchmarks | Approximately one million augmented clips planned across source corpora; released subsets include 350,530 How2Sign viewpoint clips and 82,570 PHOENIX14T viewpoint clips as of 24 Nov 2026 | Derived data, not independent recordings. Released data are non-commercial; original source-corpus terms override where more restrictive. See the [dataset release table](https://signnet.chatsign.ai/). |
+| [MSR Gesture 3D](https://www.uow.edu.au/~wanqing/#Datasets) | Depth-based hand gestures; auxiliary visual pretraining | Small depth-sequence gesture benchmark | Not a general sign-language corpus. Include it only when the experimental task genuinely concerns the gestures represented in the dataset. |
+| [NYU Hand Pose Dataset](https://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm) | Generic hand pose; auxiliary hand-keypoint research | RGB/depth hand-pose annotations | Not a signed-language dataset. Useful only for generic hand-pose components or pretraining, with explicit task caveats. |
+
+## Lexical resources and dataset indexes
+
+Lexical resources and dictionaries are valuable for vocabulary lookup, sign retrieval, weak supervision, and cross-lingual representation learning. They are **not automatically sentence-aligned corpora** and may have different rights from research datasets.
+
+- [Sign Language Dataset Compendium](https://www.sign-lang.uni-hamburg.de/lr/compendium/) — research-oriented index of signed-language corpora and lexical resources. The language index covers resources involving 83 signed languages. [Language index](https://www.sign-lang.uni-hamburg.de/lr/compendium/language/index.html).
+- [SpreadTheSign](https://www.spreadthesign.com/) — multilingual sign dictionary resource. Useful for lexical video retrieval and representation learning; check terms before scraping, downloading, or training.
+- [ASL-LEX](https://asl-lex.org/) — lexical and phonological database for American Sign Language.
+- [Auslan Signbank](https://auslan.org.au/) — Australian Sign Language dictionary and lexical resource.
+- [BSL SignBank](https://bslsignbank.ucl.ac.uk/) — British Sign Language lexical resource.
+- [DGS-Korpus / Public DGS Corpus](https://www.sign-lang.uni-hamburg.de/dgs-korpus/) — German Sign Language corpus and linked lexical/linguistic resources.
+- [Open-Sign-Language](https://github.com/Ginqwerty/Open-Sign-Language) — community-maintained index of sign-language datasets, papers, and reported benchmarks.
+- [Sign-Language Datasets at Scale (ACL 2026)](https://aclanthology.org/2026.acl-long.1928/) — survey of 120 resources across 35 signed languages and a proposed 24-field Sign-Language Datasheet.
+
+## Historical and access-restricted resources
+
+These resources remain useful for literature reviews and reproducing older experiments, but their download routes, metadata, or licensing may be outdated. Confirm all details with the original maintainers before use.
+
+| Resource | Language / focus | Notes |
+|---|---|---|
+| [SIGNUM](https://www.phonetik.uni-muenchen.de/forschung/Bas/SIGNUM/) | DGS | Historical multi-signer resource; check current access and exact release. |
+| [DGS Kinect 40](https://www.cvssp.org/data/KinectSign/webpages/downloads.html) | DGS | Controlled Kinect recordings; 40-class benchmark. |
+| [GSL 20](https://www.sign-lang.uni-hamburg.de/lr/compendium/) | Greek Sign Language | Older small vocabulary dataset; original access route may be unavailable. |
+| [PSL 101](http://vision.kia.prz.edu.pl/) | Polish Sign Language | Legacy entry with incomplete class, signer, and sample metadata. |
+| [Purdue ASL](http://www2.ece.ohio-state.edu/~aleix/ASLdatabase.htm) | ASL | Legacy video collection; access details should be confirmed. |
+| [CUNY ASL Corpus for Animation](https://facundoq.github.io/unlp/sign_language_datasets/latlab.cs.qc.cuny.edu/corpus) | ASL | Animation-oriented linguistic resource; check the exact data format. |
+| [SignsWorld Atlas](https://www.sciencedirect.com/science/article/pii/S1319157814000548) | Arabic sign resources | Older benchmark; metadata and availability need re-checking. |
+| [BosphorusSign](https://www.cmpe.boun.edu.tr/pilab/BosphorusSign/home_en.html) | Turkish Sign Language | Historical resource; verify access and current project status. |
+| [IIITA-ROBITA](https://robita.iiita.ac.in/dataset.php) | Indian Sign Language | Legacy isolated-sign database; older metadata is incomplete. |
+
+### Resources intentionally excluded from the core catalogue
+
+Generic hand-gesture datasets, action-recognition datasets, face datasets, and audio-visual speech/lip-reading corpora are not sign-language datasets merely because they contain hands, faces, or human movement. They can be useful auxiliary resources, but should be labelled as such and not mixed into sign-language benchmark comparisons.
+
+---
+
+## Choosing a dataset
+
+Use the following checklist before selecting a dataset or comparing published results:
+
+1. **Language identity:** identify the signed language and regional variety. ASL, BSL, DGS, CSL, ISL (Indian), ISL (Irish), LSA, MoSL, and other signed languages are not interchangeable.
+2. **Task fit:** distinguish isolated sign recognition, continuous recognition, translation, fingerspelling, sign spotting, lexical retrieval, and sign production.
+3. **Annotation fit:** check whether the resource provides glosses, spoken-language translations, temporal boundaries, facial/non-manual annotations, pose, depth, or 3D meshes.
+4. **Signer diversity:** record signer count, demographic coverage, signing experience, handedness, and whether the test signers are unseen during training.
+5. **Domain diversity:** inspect camera angle, lighting, background, clothing, recording setup, region, genre, and whether the corpus is studio, broadcast, classroom, or in-the-wild.
+6. **Leakage risk:** check repeated phrases, duplicate clips, overlapping source videos, and signer overlap across train/validation/test splits.
+7. **Versioning:** pin a release, download date, annotation version, and checksum where available.
+8. **Rights:** verify rights for raw video, derived pose data, annotations, redistribution, commercial use, and model training separately.
+9. **Representativeness:** do not generalise from a small vocabulary, one signer, one dialect, or a narrow domain to an entire signed language.
+10. **Community review:** involve Deaf signers and relevant language experts in annotation validation and evaluation design.
+
+## Dataset documentation checklist
+
+For every new entry, document as many of these fields as the source makes available:
+
+| Field | What to record |
+|---|---|
+| Identity | Dataset name, acronym, version, year, DOI, and canonical project page |
+| Language | Signed language, regional variety, country/region, and spoken-language translation pair |
+| Task | ISLR, CSLR, SLT, fingerspelling, segmentation, retrieval, production, or linguistic corpus |
+| Domain | Conversation, news, weather, education, dictionary, studio, in-the-wild, or other |
+| Scale | Hours, clips, sentences, tokens, classes, signers, and annotation counts |
+| Modalities | RGB, multi-view, depth, audio, pose, face, hands, body, mesh, or text |
+| Annotation | Gloss, translation, temporal boundaries, phonology, non-manual features, signer IDs, or metadata |
+| Collection | Recording setup, camera properties, prompts, elicitation protocol, and collection period |
+| Splits | Official train/validation/test split and signer/source independence |
+| Access | Public download, application, agreement, video IDs, or contact-author process |
+| Rights | Licence for each component: video, annotations, pose, derived data, and code |
+| Ethics | Consent, data governance, privacy restrictions, and permitted research uses |
+| Reproducibility | Preprocessing, checksums, evaluation scripts, and baseline references |
+| Limitations | Known bias, missing modalities, low signer diversity, weak labels, and domain constraints |
+
+The [ACL 2026 Sign-Language Datasheet paper](https://aclanthology.org/2026.acl-long.1928/) proposes a 24-field documentation framework. Use the paper's original schema when implementing that datasheet; the checklist above is a practical summary for catalogue contributions, not a replacement for the published schema.
+
+## Licensing, consent, and responsible use
+
+- **Publicly accessible does not mean unrestricted.** A public link does not grant permission to redistribute videos, train commercial models, or use data outside the stated purpose.
+- **Check each component separately.** Video, annotations, pose/keypoints, meshes, translations, and code may have different licences.
+- **Respect source-platform terms.** For datasets built from online videos, the release may provide IDs and annotations rather than the videos themselves.
+- **Do not remove provenance.** Cite the dataset paper, original maintainers, release version, and any source corpus used to create derived data.
+- **Protect signer privacy.** Faces, bodies, and motion patterns can be identifying. Follow consent, retention, access, and re-identification restrictions.
+- **Avoid misleading language claims.** A dataset collected from a small group of volunteers is not automatically representative of every regional community using a named language.
+- **Include Deaf expertise.** Deaf signers and language experts should be involved in collection design, annotation, validation, and evaluation, with appropriate compensation.
+
+## How to contribute
+
+Contributions are welcome: new datasets, updated access information, corrected statistics, missing languages, new releases, and verified licensing details.
+
+### Before opening a pull request
+
+- Prefer the original dataset page, paper, DOI, or institutional repository over secondary blog posts.
+- Confirm that the resource contains signed-language data or clearly label it as an auxiliary hand-pose/gesture resource.
+- Do not infer sample counts, signers, licences, or download permissions from a paper title.
+- Add a release/version date where possible.
+- Report whether the resource is open, restricted, derived, synthetic, or ID-only.
+- Keep one canonical entry per dataset; list aliases and versions in the same entry.
+- If a link is broken, open an issue with the dataset name and the last known source.
+
+### Suggested contribution format
+
+```markdown
+| [Dataset name](official-url) | Language; task | Hours/clips/classes/signers; modalities; annotations | Access status; licence; key limitations |
+```
+
+For a fuller entry:
+
+```markdown
+- **Dataset name** (Year, version)
+  - Signed language(s):
+  - Task(s):
+  - Scale:
+  - Modalities and annotations:
+  - Official data page:
+  - Paper / DOI:
+  - Access and licence:
+  - Official split / evaluation:
+  - Known limitations:
+  - Last checked:
+```
+
+Please update the **Last reviewed** date only after checking the relevant source pages. Corrections to access conditions and licensing are especially valuable.
+
+## Citation
+
+If you use this catalogue, please cite the original dataset papers and resource maintainers for every dataset used. A citation to this index does not replace the original dataset citation.
+
+```bibtex
+@misc{sign_language_datasets_catalogue,
+  title        = {Sign Language Datasets: A Curated Catalogue},
+  author       = {Alexey Prikhodko},
+  year         = {2026},
+  howpublished = {\url{https://github.com/yayayru/sign-lanuage-datasets}}
+}
+```
+
+The repository's own content is distributed under the licence in [LICENSE](LICENSE). Third-party datasets, videos, papers, annotations, and linked resources retain their own licences and terms.
+
+---
+
+If this catalogue helps you find the right data faster, consider giving it a ⭐, sharing it with your research group, and contributing a verified dataset entry. The most useful contributions improve coverage, accuracy, provenance, and reproducibility.
